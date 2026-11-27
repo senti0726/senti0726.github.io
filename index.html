@@ -1,11 +1,102 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>senti0726</title><style>:root{color-scheme:dark}body{background:#000;color:#c0caf5;font:17px/1.6 system-ui,sans-serif;max-width:42rem;margin:3rem auto;padding:0 16px}a{color:#7aa2f7}h1,h2{color:#bb9af7;font-weight:600}code{color:#9ece6a}small{color:#565f89}</style></head><body>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>senti0726</title>
+<meta name="description" content="Software engineering student. Terminal rendering, desktop tooling and AI-assisted development, each measured before and after.">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#000000">
+<link rel="preload" href="assets/jbm-regular.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:"JBM";src:url(assets/jbm-regular.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"JBM";src:url(assets/jbm-bold.woff2) format("woff2");font-weight:700;font-display:swap}
+:root{--bg:#000;--fg:#c0caf5;--dim:#737aa2;--line:#1a1b26;--blue:#7aa2f7;--cyan:#7dcfff;--purple:#bb9af7;--green:#9ece6a;--panel:#0d0e14;--border:#292e42}
+*{box-sizing:border-box}
+html{background:var(--bg)}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.65 "JBM",ui-monospace,"SF Mono",Menlo,Consolas,monospace}
+a{color:var(--blue);text-decoration:none}
+a:hover,a:focus-visible{color:var(--cyan);text-decoration:underline}
+a:focus-visible{outline:1px solid var(--cyan);outline-offset:3px}
+main{max-width:52rem;margin:0 auto;padding:4.5rem 1.25rem 4rem;display:flex;flex-direction:column;gap:3rem}
+p{margin:0}
+.prompt{color:var(--dim)}
+.prompt .u{color:var(--green)}
+.prompt .d{color:var(--blue)}
+header{display:flex;flex-direction:column;gap:.75rem}
+h1{margin:0;font-size:2.6rem;line-height:1.15;font-weight:700;color:var(--purple)}
+.lede{max-width:40rem}
+.dim{color:var(--dim)}
+nav{display:flex;flex-wrap:wrap;gap:1.25rem;margin-top:.25rem}
+section{display:flex;flex-direction:column;gap:1.75rem}
+article{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:1.25rem;align-items:start;border-top:1px solid var(--line);padding-top:1.75rem}
+article.text{grid-template-columns:1fr}
+.media{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;background:var(--panel);border:1px solid var(--border);border-radius:6px}
+.body{display:flex;flex-direction:column;gap:.5rem}
+h2{margin:0;font-size:1.25rem;color:var(--blue)}
+.proof{color:var(--green);font-size:14px}
+.link{font-size:14px}
+footer{border-top:1px solid var(--line);padding-top:1.25rem;color:var(--dim);font-size:14px;display:flex;flex-wrap:wrap;gap:1.25rem;align-items:center}
+.cursor{display:inline-block;width:.6em;height:1.1em;background:var(--fg);vertical-align:text-bottom;animation:blink 1.1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+@media (max-width:30rem){h1{font-size:2rem}main{padding-top:3rem}}
+@media (prefers-reduced-motion:reduce){.cursor{animation:none}}
+</style>
+</head>
+<body>
+<main>
+
+<header>
+<p class="prompt"><span class="u">senti@expertbook</span> <span class="d">~</span> $ whoami</p>
 <h1>senti0726</h1>
-<p>Software engineering student. I build and tune my own Linux desktop, and publish the parts that might help someone else.</p>
-<h2>Projects</h2>
-<ul>
-<li><a href="https://github.com/senti0726/linux-wallpaperengine">linux-wallpaperengine</a> — Wallpaper Engine backgrounds for Linux (fork)</li>
-<li><a href="https://github.com/senti0726/termux-smooth-scroll">termux-smooth-scroll</a> — Termux with smooth scrolling</li>
-<li><a href="https://github.com/senti0726/obsidian-tweaks">obsidian-tweaks</a> — Obsidian plugins, patches and CSS snippets</li>
-</ul>
-<p><a href="privacy.html">Privacy policy</a> · <a href="https://github.com/senti0726">GitHub</a></p>
-</body></html>
+<p class="lede">Software engineering student. I rebuild the parts of my Linux desktop that annoy me, measure whether the fix worked, and publish the ones that might help someone else.</p>
+<p class="dim">Built with Claude Code, directed and debugged by me.</p>
+<nav>
+<a href="https://github.com/senti0726">[github]</a>
+</nav>
+</header>
+
+<section aria-labelledby="projects">
+<p class="prompt" id="projects"><span class="u">senti@expertbook</span> <span class="d">~</span> $ ls projects/</p>
+
+<article>
+<video class="media" src="assets/saintty-claude.mp4" poster="assets/saintty-claude.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Claude Code scrolling in Saintty: the text slides smoothly while the prompt box stays put"></video>
+<div class="body">
+<h2>saintty/</h2>
+<p>A Ghostty fork that scrolls pixel by pixel. It works out which part of the screen an app like nvim, tmux or Claude Code just scrolled and slides only that region, so status lines and borders stay still.</p>
+<p class="proof">GPU while typing with a glow shader: 33&nbsp;%&nbsp;→&nbsp;5.5&nbsp;%</p>
+<a class="link" href="https://github.com/senti0726/saintty">→ github.com/senti0726/saintty</a>
+</div>
+</article>
+
+<article class="text">
+<div class="body">
+<h2>termux-smooth-scroll/</h2>
+<p>The same idea on Android: Termux with smooth scrolling and touch flings that glide, including inside nvim and tmux over mosh.</p>
+<a class="link" href="https://github.com/senti0726/termux-smooth-scroll/tree/scroll-bands">→ github.com/senti0726/termux-smooth-scroll</a>
+</div>
+</article>
+
+<article class="text">
+<div class="body">
+<h2>obsidian-tweaks/</h2>
+<p>Small Obsidian plugins, patches and CSS snippets, each written because something in Obsidian didn't do what I wanted and no fix existed yet. Includes a vim cursor fix and a Termux-style key row for Android.</p>
+<a class="link" href="https://github.com/senti0726/obsidian-tweaks">→ github.com/senti0726/obsidian-tweaks</a>
+</div>
+</article>
+
+</section>
+
+<footer>
+<a href="privacy.html">privacy policy</a>
+<span aria-hidden="true">$ <span class="cursor"></span></span>
+</footer>
+
+</main>
+<script>
+if (matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  for (const v of document.querySelectorAll('video[autoplay]')) { v.removeAttribute('autoplay'); v.pause(); v.controls = true; }
+}
+</script>
+</body>
+</html>
